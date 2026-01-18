@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Richard Ifeanyi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0a; color: #f5f5f5; }
+        h2 { font-family: 'Playfair Display', serif; }
+        .nav-blur { backdrop-filter: blur(10px); background: rgba(10, 10, 10, 0.8); }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 px-6 py-6 flex justify-between items-center nav-blur border-b border-gray-900">
+        <a href="index.html" class="text-2xl font-bold tracking-widest uppercase">Richard Ifeanyi</a>
+        <div class="hidden md:flex space-x-10 text-sm tracking-widest uppercase font-light">
+            <a href="index.html" class="hover:text-gray-400 transition">Home</a>
+            <a href="portfolio.html" class="text-gray-400">Portfolio</a>
+            <a href="index.html#contact" class="hover:text-gray-400 transition">Contact</a>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+        <div class="mb-16 text-center">
+            <h2 class="text-4xl md:text-6xl mb-4">Selected Works</h2>
+            <div class="flex justify-center space-x-6 text-xs tracking-[0.3em] uppercase text-gray-500">
+                <button class="hover:text-white transition">All</button>
+                <button class="hover:text-white transition">Wedding</button>
+                <button class="hover:text-white transition">Portrait</button>
+                <button class="hover:text-white transition">Travel</button>
+            </div>
+        </div>
+
+        <!-- Masonry Gallery -->
+        <div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+            <div class="break-inside-avoid">
+                <img src="./assets/IMG_1792.JPG" class="w-full hover:opacity-80 transition cursor-crosshair rounded-sm" alt="Portrait">
+            </div>
+            <div class="break-inside-avoid">
+                <img src="./assets/IMG_1788.JPG" class="w-full hover:opacity-80 transition cursor-crosshair rounded-sm" alt="Wedding">
+            </div>
+            <div class="break-inside-avoid">
+                <img src="./assets/IMG_1793.JPG" class="w-full hover:opacity-80 transition cursor-crosshair rounded-sm" alt="Editorial">
+            </div>
+            <div class="break-inside-avoid">
+                <img src="./assets/IMG_1797.JPG" class="w-full hover:opacity-80 transition cursor-crosshair rounded-sm" alt="Events">
+            </div>
+            <div class="break-inside-avoid">
+                <img src="./assets/IMG_1796.JPG" class="w-full hover:opacity-80 transition cursor-crosshair rounded-sm" alt="Travel">
+            </div>
+            <div class="break-inside-avoid">
+                <img src="./assets/IMG_1787.JPG" class="w-full hover:opacity-80 transition cursor-crosshair rounded-sm" alt="Portrait">
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

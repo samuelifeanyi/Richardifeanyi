@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richard Ifeanyi | Visual Storyteller</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0a; color: #f5f5f5; }
+        h1, h2, .brand { font-family: 'Playfair Display', serif; }
+        .hero-gradient { background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.8)); }
+        .nav-blur { backdrop-filter: blur(10px); background: rgba(10, 10, 10, 0.8); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 px-6 py-6 flex justify-between items-center transition-all duration-300" id="navbar">
+        <a href="index.html" class="brand text-2xl font-bold tracking-widest uppercase">Richard Ifeanyi</a>
+        
+        <div class="hidden md:flex space-x-10 text-sm tracking-widest uppercase font-light">
+            <a href="index.html" class="hover:text-gray-400 transition">Home</a>
+            <a href="portfolio.html" target="_blank" class="hover:text-gray-400 transition">Portfolio</a>
+            <a href="#about" class="hover:text-gray-400 transition">About</a>
+            <a href="#contact" class="hover:text-gray-400 transition">Contact</a>
+        </div>
+
+        <button id="menu-btn" class="md:hidden text-2xl focus:outline-none">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-black z-[60] hidden flex-col items-center justify-center space-y-8 text-2xl uppercase tracking-tighter">
+        <button id="close-btn" class="absolute top-10 right-10 text-3xl">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="./assets/IMG_1795.JPG" class="absolute inset-0 w-full h-full object-cover grayscale" alt="Hero Image">
+        <div class="absolute inset-0 hero-gradient"></div>
+        
+        <div class="relative z-10 text-center px-6">
+            <span class="text-sm uppercase tracking-[0.5em] mb-4 block animate-pulse">Based in Port Harcourt, Nigeria</span>
+            <h1 class="text-5xl md:text-8xl font-bold mb-6">Capturing the <br><span class="italic">Soul of the Moment</span></h1>
+            <a href="portfolio.html" target="_blank" class="inline-block border border-white px-10 py-4 hover:bg-white hover:text-black transition-all duration-300 uppercase text-xs tracking-widest">View Work</a>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-6">
+                    <img src="./assets/IMG_1796.JPG" class="w-full aspect-[3/4] object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Weddings</h3>
+                <p class="text-gray-500 text-sm">Timeless stories of love and togetherness.</p>
+            </div>
+            <div class="group cursor-pointer md:mt-12">
+                <div class="overflow-hidden mb-6">
+                    <img src="./assets/IMG_1792.JPG" class="w-full aspect-[3/4] object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Portraits</h3>
+                <p class="text-gray-500 text-sm">Character and emotion in every frame.</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-6">
+                    <img src="./assets/IMG_1797.JPG" class="w-full aspect-[3/4] object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl mb-2">Editorial</h3>
+                <p class="text-gray-500 text-sm">Visual narratives for brands and fashion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+<section id="about" class="py-24 px-6 bg-[#0f0f0f]">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+        <!-- Image with decorative border -->
+        <div class="relative group">
+            <div class="absolute -inset-4 border border-gray-800 translate-x-2 translate-y-2 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-500"></div>
+            <img src="./assets/P.jpg" alt="Richard Ifeanyi" class="relative z-10 w-full grayscale hover:grayscale-0 transition duration-700">
+        </div>
+
+        <!-- Bio Text -->
+        <div>
+            <span class="text-xs uppercase tracking-[0.4em] text-gray-500 mb-4 block font-light">The Artist Behind the Lens</span>
+            <h2 class="text-4xl md:text-5xl mb-8 leading-tight">Richard Ifeanyi <br><span class="italic text-gray-400">Visual Storyteller</span></h2>
+            <div class="space-y-6 text-gray-400 leading-relaxed font-light">
+                <p>
+                    With over a decade of experience capturing the vibrant energy of Port Harcourt and the quiet intimacy of human emotion, I believe every photograph is a dialogue between the light and the soul.
+                </p>
+                <p>
+                    My approach is minimalist yet deeply intentional. Whether it's the chaotic beauty of a high-fashion editorial or the raw, unscripted moments of a wedding, I seek to find the "still point" in a turning world.
+                </p>
+                <div class="pt-6">
+                    <h4 class="text-white text-sm uppercase tracking-widest mb-4">Philosophy</h4>
+                    <ul class="grid grid-cols-2 gap-4 text-xs uppercase tracking-widest">
+                        <li>— Natural Light</li>
+                        <li>— Raw Emotion</li>
+                        <li>— Cinematic Tones</li>
+                        <li>— Timelessness</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>  
+ 
+
+<!-- Contact Section -->
+<section id="contact" class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-3 gap-16">
+        <!-- Contact Intro -->
+        <div class="lg:col-span-1">
+            <h2 class="text-4xl mb-6">Let's <br><span class="italic text-gray-400">Connect.</span></h2>
+            <p class="text-gray-500 mb-10 font-light leading-relaxed">
+                Currently accepting bookings in Port Harcourt and worldwide. Choose your preferred way to reach out or follow my latest work behind the scenes.
+            </p>
+            
+            <div class="space-y-4">
+                <span class="text-[10px] uppercase tracking-[0.4em] text-gray-600 block">Location</span>
+                <p class="text-sm tracking-widest font-light">Port Harcourt, Nigeria / Worldwide</p>
+            </div>
+        </div>
+
+        <!-- Connection Grid -->
+        <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            
+            <!-- WhatsApp Card -->
+            <a href="https://wa.link/zxousr" 
+               target="_blank"
+               class="group bg-[#0f0f0f] border border-gray-800 p-8 flex flex-col justify-between hover:border-white transition-all duration-500">
+                <div>
+                    <i class="fab fa-whatsapp text-2xl mb-4 text-gray-600 group-hover:text-[#25D366] transition-colors"></i>
+                    <h3 class="text-sm font-light tracking-widest uppercase mb-1">WhatsApp</h3>
+                    <p class="text-[10px] text-gray-500 font-light tracking-widest uppercase">Direct Chat</p>
+                </div>
+                <div class="mt-8 flex items-center space-x-3 text-[9px] uppercase tracking-[0.3em]">
+                    <span>Message</span>
+                    <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
+                </div>
+            </a>
+
+            <!-- Email Card -->
+            <a href="mailto:Richardifeanyifrancis@gmail.com" 
+               class="group bg-[#0f0f0f] border border-gray-800 p-8 flex flex-col justify-between hover:border-white transition-all duration-500">
+                <div>
+                    <i class="far fa-envelope text-2xl mb-4 text-gray-600 group-hover:text-white transition-colors"></i>
+                    <h3 class="text-sm font-light tracking-widest uppercase mb-1">Email</h3>
+                    <p class="text-[10px] text-gray-500 font-light tracking-widest uppercase">Inquiries</p>
+                </div>
+                <div class="mt-8 flex items-center space-x-3 text-[9px] uppercase tracking-[0.3em]">
+                    <span>Send Mail</span>
+                    <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
+                </div>
+            </a>
+
+            <!-- Instagram Card -->
+            <a href="https://www.instagram.com/richardifeanyiphotography?igsh=bHp5aGE1OTlqeG5n&utm_source=qr" 
+               target="_blank"
+               class="group bg-[#0f0f0f] border border-gray-800 p-8 flex flex-col justify-between hover:border-white transition-all duration-500">
+                <div>
+                    <i class="fab fa-instagram text-2xl mb-4 text-gray-600 group-hover:text-[#E1306C] transition-colors"></i>
+                    <h3 class="text-sm font-light tracking-widest uppercase mb-1">Instagram</h3>
+                    <p class="text-[10px] text-gray-500 font-light tracking-widest uppercase">Portfolio</p>
+                </div>
+                <div class="mt-8 flex items-center space-x-3 text-[9px] uppercase tracking-[0.3em]">
+                    <span>Follow</span>
+                    <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
+                </div>
+            </a>
+
+            <!-- TikTok Card -->
+            <a href="https://www.tiktok.com/@richview.weddings?_r=1&_t=ZS-93B3bEqctk5" 
+               target="_blank"
+               class="group bg-[#0f0f0f] border border-gray-800 p-8 flex flex-col justify-between hover:border-white transition-all duration-500">
+                <div>
+                    <i class="fab fa-tiktok text-2xl mb-4 text-gray-600 group-hover:text-[#ff0050] transition-colors"></i>
+                    <h3 class="text-sm font-light tracking-widest uppercase mb-1">TikTok</h3>
+                    <p class="text-[10px] text-gray-500 font-light tracking-widest uppercase">Behind Scenes</p>
+                </div>
+                <div class="mt-8 flex items-center space-x-3 text-[9px] uppercase tracking-[0.3em]">
+                    <span>Watch</span>
+                    <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+    <footer class="py-12 border-t border-gray-900 text-center text-gray-600 text-xs tracking-widest uppercase">
+        <p>&copy; 2026 Richard Ifeanyi Photography. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
